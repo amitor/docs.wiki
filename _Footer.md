@@ -1,0 +1,1 @@
+The Amitor User Manual is marked **CC-BY-SA-4.0**. Amitor is a registered trademark of ItNix, LLC.
